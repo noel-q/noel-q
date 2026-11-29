@@ -24,13 +24,9 @@ Bookings and payments for community sports clubs, being piloted with NetRunners.
 
 #### [TimeBridge](https://github.com/noel-q/TBridge)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/timebridge-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/timebridge-light.png">
-  <img src="./assets/timebridge-light.png" alt="TimeBridge converting 17:00 in London to New York, Denver and Tokyo" width="100%">
-</picture>
+<img src="./assets/timebridge.png" alt="TimeBridge converting 17:00 in London to New York, Denver and Tokyo, with Tokyo on the next day" width="100%">
 
-Finds a meeting time that works across time zones. Works offline, with no account. [Live](https://tbridge.noel-q.dev) · [Case study](https://noel-q.dev/projects/timebridge)
+Same moment. Different cities. Pick a date and time, add the cities you care about, and see each local time with daylight saving handled. City search uses a bundled index in your browser. No account, analytics or cookies. [Live](https://tbridge.noel-q.dev) · [Case study](https://noel-q.dev/projects/timebridge)
 
 ### Also
 
